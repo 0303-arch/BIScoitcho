@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@color/material_dynamic_neutral_variant80"
+    >
+
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_centerVertical="true"
+        android:layout_centerInParent="true"
+        android:background=""
+        android:src="@drawable/logo"/>
+
+    <TextView
+        android:id="@+id/imgBiscoitcho"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgLogo"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="5dp"
+        android:text="Biscoitcho"
+        android:textSize="25dp"/>
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/pgbLogo"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imgBiscoitcho"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="5dp"
+        android:indeterminate="true"
+
+
+</RelativeLayout>
